@@ -1,32 +1,32 @@
-# React + TypeScript + Vite
+# ReactStudy
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+React 연습용 저장소입니다. React의 기본 개념을 작은 예제로 직접 만들어 보며 익히고 있습니다.
 
-Currently, two official plugins are available:
+## 기술 스택
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19
+- TypeScript
+- Vite
+- Oxlint, Prettier
 
-## React Compiler
+## 예제
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| 예제 | 파일 | 연습한 내용 |
+| --- | --- | --- |
+| Box | `src/component/BoxEx.tsx` | props 전달 |
+| Counter | `src/component/CounterEx.tsx` | 전역 변수, 지역 변수, state의 차이 |
+| 가위바위보 | `src/component/RPS/` | state, 이벤트 처리, 컴포넌트 분리, 조건부 렌더링 |
 
-## Expanding the Oxlint configuration
+## 실행 방법
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+| 명령어 | 설명 |
+| --- | --- |
+| `npm run dev` | 개발 서버 실행 |
+| `npm run build` | 타입 체크 후 빌드 |
+| `npm run lint` | Oxlint 검사 |
+| `npm run preview` | 빌드 결과 미리보기 |
