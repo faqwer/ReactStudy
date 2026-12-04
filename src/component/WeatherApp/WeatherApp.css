@@ -1,0 +1,50 @@
+body {
+  background: url(https://img1.kakaocdn.net/thumb/R1280x0.fjpg/?fname=http://t1.kakaocdn.net/brunch/service/user/5uYQ/image/6smXjZGqH6RBCHWUqfbWOjhl2Kw.jpg)
+    center no-repeat;
+  height: 100vh;
+}
+
+.container {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.container .weatherBox {
+  min-width: 100px;
+  min-height: 200px;
+  border: 2px solid red;
+  background-color: rgb(255, 161, 161);
+  border-radius: 15px;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 20px;
+}
+
+.container .btn-box {
+  display: flex;
+  gap: 5px;
+}
+
+.container .btn-box > button,
+.container .btn-box > button.act:hover {
+  padding: 10px 20px;
+  border-radius: 10px;
+  background-color: aliceblue;
+  color: #254174;
+  border: none;
+  cursor: pointer;
+}
+
+.container .btn-box > button:hover,
+.container .btn-box > button.act {
+  background-color: rgb(0, 136, 255);
+  color: #ffffff;
+}
