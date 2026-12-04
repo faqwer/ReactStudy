@@ -1,10 +1,10 @@
 import './App.css'
-import RPSContainer from './component/RPS/RPSContainer'
+import ReactLifeCycle from './component/ReactLifeCycle/ReactLifeCycle'
 
 const App = () => {
   return (
     <div>
-      <RPSContainer />
+      <ReactLifeCycle />
     </div>
   )
 }
