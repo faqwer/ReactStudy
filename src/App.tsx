@@ -1,10 +1,10 @@
 import './App.css'
-import ReactLifeCycle from './component/ReactLifeCycle/ReactLifeCycle'
+import WeatherApp from './component/WeatherApp/WeatherApp'
 
 const App = () => {
   return (
     <div>
-      <ReactLifeCycle />
+      <WeatherApp />
     </div>
   )
 }
