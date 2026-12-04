@@ -31,7 +31,7 @@ const ReactLifeCycle = () => {
   return (
     <div>
       <h1>ReactLifeCycle</h1>
-      {console.log('렌더!!')}
+      {/* {console.log('렌더!!')} */}
       <div>count: {count}</div>
       <div>value: {value}</div>
       <button onClick={() => handleClick()}>Click me</button>
