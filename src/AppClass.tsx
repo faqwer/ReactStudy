@@ -1,4 +1,5 @@
 import React, { Component } from 'react'
+import BoxClassEx from './component/BoxClassEx'
 
 interface Props {}
 
@@ -21,6 +22,20 @@ export default class AppClass extends Component<Props, AppClassState> {
       count: prevState.count + 1,
       value: prevState.value + 1,
     }))
+    console.log('increaseCount', this.state)
+  }
+
+  componentDidMount(): void {
+    //app 초기 작업 or API 호출
+    console.log('componentDidMount')
+  }
+
+  componentDidUpdate(
+    prevProps: Readonly<Props>,
+    prevState: Readonly<AppClassState>,
+    snapshot?: any,
+  ): void {
+    console.log('componentDidUpdate', this.state)
   }
 
   render() {
@@ -30,6 +45,7 @@ export default class AppClass extends Component<Props, AppClassState> {
         <div>count: {this.state.count}</div>
         <div>value: {this.state.value}</div>
         <button onClick={this.increaseCount}>Click me</button>
+        {this.state.count % 2 === 0 && <BoxClassEx />}
       </div>
     )
   }
