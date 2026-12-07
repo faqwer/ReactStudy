@@ -3,9 +3,9 @@ import { create } from 'zustand'
 type CounterState = {
   count: number
   increase: () => void
-  increaseBy: (value) => void
+  increaseBy: (value: number) => void
   decrease: () => void
-  decreaseBy: (value) => void
+  decreaseBy: (value: number) => void
 }
 
 const counterStore = create<CounterState>((set) => ({
