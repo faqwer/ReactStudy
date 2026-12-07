@@ -11,6 +11,7 @@ import LoginPage from './component/RouterPage/LoginPage'
 
 import './App.css'
 import UserPage from './component/RouterPage/UserPage'
+import ZustandPage from './component/Zustand/ZustandPage'
 
 const App = () => {
   const [authenticate, setAuthenticate] = useState(false)
@@ -23,6 +24,7 @@ const App = () => {
       <header>
         <nav>
           <Link to="/">Homepage</Link>
+          <Link to="/zustand">Zustand</Link>
           <Link to="/products">products</Link>
           <Link to="/counterEx">counter</Link>
           <Link to="/rps">RPS</Link>
@@ -32,6 +34,7 @@ const App = () => {
       </header>
       <Routes>
         <Route path="/" element={<Homepage />} />
+        <Route path="/zustand" element={<ZustandPage />} />
         <Route path="/products" element={<ProductsPage />} />
         <Route path="/products/:id" element={<ProductsDetailPage />} />
         <Route path="/counterEx" element={<CounterEx />} />
