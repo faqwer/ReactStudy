@@ -13,6 +13,9 @@ import './App.css'
 import UserPage from './component/RouterPage/UserPage'
 import ZustandPage from './component/Zustand/ZustandPage'
 import ZustandContactList from './component/Zustand/ZustandContactList'
+import ReduxPage from './component/Redux/ReduxPage'
+import { Provider } from 'react-redux'
+import store from './stores/reduxCounterStore'
 
 const App = () => {
   const [authenticate, setAuthenticate] = useState(false)
@@ -21,10 +24,11 @@ const App = () => {
   }
 
   return (
-    <>
+    <Provider store={store}>
       <header>
         <nav>
           <Link to="/">Homepage</Link>
+          <Link to="/reduxPage">ReduxPage</Link>
           <Link to="/zustand">Zustand</Link>
           <Link to="/zustandContactList">zustandContactList</Link>
           <Link to="/products">products</Link>
@@ -36,6 +40,7 @@ const App = () => {
       </header>
       <Routes>
         <Route path="/" element={<Homepage />} />
+        <Route path="/reduxPage" element={<ReduxPage />} />
         <Route path="/zustand" element={<ZustandPage />} />
         <Route path="/zustandContactList" element={<ZustandContactList />} />
         <Route path="/products" element={<ProductsPage />} />
@@ -47,7 +52,7 @@ const App = () => {
         <Route path="/login" element={<LoginPage />} />
         <Route path="/user" element={<PrivateRoute />} />
       </Routes>
-    </>
+    </Provider>
   )
 }
 
